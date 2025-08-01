@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="calculadoraStyle.css">
+    <title>Calculadora de Médias e Notas</title>
+</head>
+<body>
+    <header>
+        <h1>Média das Notas dos Alunos</h1>
+    </header>
+
+    <main>
+        <div class="calculadora">
+            <form>
+                <label for="notaInput">Nota:</label>        
+                <input type="text" name="notaInput" id="notaInput"> 
+                <button type="button" onclick="adicionarNota()">Adicionar</button>
+            </form>
+            <textarea id="listaNotas" class="listaNotas" rows="6" readonly></textarea>
+            <button type="button" onclick="calcularMedia()" class="calcularMedia">Calcular Média</button>
+            <div id="resultado" class="resultado">
+            </div>
+        </div>
+    </main>
+    <script src="calculadoraDOM.js"></script>
+</body>
+</html>

@@ -1,0 +1,66 @@
+*{
+    padding: 0;
+    margin: 0;
+    text-decoration: none;
+    font-family: "Alata", sans-serif;
+    line-height: 100%;
+}
+
+body{
+    background-color: aquamarine;
+}
+
+header{
+    display: flex;
+    justify-content: center;
+    padding-top: .625rem;
+    padding-bottom: .625rem;
+}
+
+header h1{
+    color: white;
+    text-shadow: 0 0 .625rem black;
+}
+
+main{
+    display:flex;
+    justify-content: center;
+}
+
+button{
+    background-color: aquamarine;
+    border: none;
+    padding: 6px;
+    color: black;
+    font-weight: bold;
+    border-radius: 2px;
+}
+.calculadora{
+    padding-top: 20px;
+    padding-bottom: 10px;
+    padding-left: 5px;
+    padding-right: 5px;
+    background-color: white;
+    box-shadow: .25rem .25rem .25rem 0 rgba(0, 0, 0, 0.596);
+    margin-top: 10px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 10px;
+    border-radius: 5px;
+}
+form{
+    display:flex;
+    flex-direction: row;
+    gap: 5px;
+}
+
+.listaNotas{
+    border: 1px black solid;
+    border-radius: 5px;
+    padding: 5px;
+}
+
+.calcularMedia{
+    align-self: flex-start;
+}
